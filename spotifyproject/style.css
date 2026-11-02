@@ -67,7 +67,6 @@ body{
 .cardContainer{
     margin: 30px;
     display: flex;
-    justify-content: center;
     gap: 10px;
     flex-wrap: wrap;
     overflow: scroll;
@@ -275,13 +274,14 @@ body{
     }
     .right{
         width: 100vw;
+        margin: 0;
 
     }
     .playbar{
-        width: calc(100vw - 60px);
+        width: calc(100vw - 110px);
     }
     .seekbar{
-        width: calc(100vw - 60px);
+        width: calc(100vw - 110px);
     }
     .hamburger{
         display: block;
@@ -292,5 +292,16 @@ body{
     }
     .cardContainer{
         margin: 0;
+        justify-content: center;
+    }
+    .close{
+        display: block;
+        gap: 23px;
+        align-items: center;
+    }
+    .abovebar{
+        flex-direction: column;
+        gap: 23px;
+        align-items: center;
     }
 }
