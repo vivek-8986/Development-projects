@@ -238,6 +238,7 @@ body{
     text-overflow: ellipsis;
     margin-right: 15px;
     color: black;
+    width: 250px;
 }
 
 .songbuttons {
@@ -255,7 +256,7 @@ body{
     color: black;
 }
 
-@media(max-width:1400px){
+@media (max-width: 1400px){
     .left{
        
         position: absolute;
@@ -271,6 +272,9 @@ body{
         top: 25px;
         width: 29px;
         
+    }
+    .songinfo{
+        width: auto;
     }
     .right{
         width: 100vw;

@@ -1,5 +1,5 @@
 console.log('lets write javaSCRIPT');
-
+let songs;
 
 
 function formatTime(seconds){
@@ -54,7 +54,7 @@ async function main() {
 
     console.log("Main function started");
 
-    let songs = await getSongs();
+    songs = await getSongs();
     playMusic(songs[0],true)
 
     console.log("Songs found:", songs);
@@ -119,6 +119,25 @@ play.addEventListener("click",()=>{
     document.querySelector(".close").addEventListener("click",() => {
         document.querySelector(".left").style.left = "-120%"
     })
+
+    // Add an event listner to previous
+    previous.addEventListener("click", ()=>{
+        let index = songs.indexOf(currentSong.src.split("/").slice(-1) [0])
+        if((index-1) >= 0){
+            playMusic(songs[index-1])
+        }
+        
+    })
+
+    // Add an event listner to previous
+    next.addEventListener("click", ()=>{
+        let index = songs.indexOf(currentSong.src.split("/").slice(-1) [0])
+        if((index+1) < songs.length){
+            playMusic(songs[index+1])
+        }
+        
+    })
+
 }
     
 main();
