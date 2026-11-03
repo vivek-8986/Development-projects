@@ -229,34 +229,67 @@ body{
 }
 
 
+.abovebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 10px;
+}
 
 .songinfo {
-    flex: 1;
     min-width: 0;
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
-    margin-right: 15px;
     color: black;
-    width: 250px;
 }
 
 .songbuttons {
     display: flex;
     justify-content: center;
-    gap: 16px;
-    flex-shrink: 0;
+    align-items: center;
+    gap: 12px;
+}
+
+.timevol {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
 }
 
 .songtime {
-    flex-shrink: 0;
-    margin-left: 15px;
-    min-width: 65px;
-    text-align: right;
     color: black;
+    width: auto;
+    font-size: 12px;
 }
 
+.volume {
+    width: 22px;
+    cursor: pointer;
+}
 @media (max-width: 1400px){
+    
+    .abovebar {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 12px;
+    }
+
+    .songinfo {
+        text-align: center;
+        width: 100%;
+    }
+
+    .songbuttons {
+        position: static;
+        transform: none;
+    }
+
+    .timevol {
+        justify-content: center;
+    }
+}
     .left{
        
         position: absolute;
