@@ -41,6 +41,15 @@ app.get("/listings/new", (req,res) => {
     res.render("listings/new.ejs");
 })
 
+
+// Edit route
+app.get("/listings/:id/edit", async(req,res) => {
+    let {id} = req.params;
+    const listing = await Listing.findById(id);
+    res.render("listings/edit.ejs",{ listing });
+})
+
+
 // Show route
 app.get("/listings/:id", async(req, res) => {
     let {id} = req.params;
@@ -56,12 +65,6 @@ app.post("/listings", async (req, res) => {
     res.redirect("/listings");                                                            
 });
 
-// Edit route
-app.get("/listings/:id/edit", async(req,res) => {
-    let {id} = req.params;
-    const listing = await Listing.findById(id);
-    res.render("listings/edit.ejs",{ listing });
-})
 
 
 // Update route
